@@ -10,11 +10,11 @@ require (
 	github.com/dustin/go-humanize v1.1.0
 	github.com/lucasb-eyer/go-colorful v1.4.1
 	github.com/minio/selfupdate v0.6.0
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/shirou/gopsutil/v4 v4.26.11
-	golang.org/x/mod v0.43.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/mod v0.44.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
